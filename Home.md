@@ -8,7 +8,7 @@ DotFeather ユーザー向けのドキュメントは[ここにあるよ！](/Xe
 
 Hello! This is a Wiki for Developers of DotFeather!
 
-End-user's Document is [here](/Xeltica/DotFeather/tree/master/docs/index.md)!
+End-user's document is [here](/Xeltica/DotFeather/tree/master/docs/index.md)!
 
 ---
 
