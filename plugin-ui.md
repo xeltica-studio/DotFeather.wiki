@@ -1,6 +1,16 @@
 # DotFeather.UI
 
-DotFeather UI は、DotFeather ゲームウィンドウに UI を表示する為のツールキットを含むプラグインです。
+DotFeather.UI は、DotFeather ゲームウィンドウに UI を表示する為のツールキットを含むプラグインです。
+
+## ウィジェット
+
+DotFeather.UI では、 UI を構成するボタンやテキストボックスといった要素をウィジェットとして表現します。
+
+`UIWidget` 抽象クラスは `IDrawable` インターフェイスを実装している、全てのウィジェットに継承されるクラスです。
+
+上記からわかるようにウィジェットは Drawable である為、コンテナーに直接追加することができます。
+
+各ウィジェットはユーザーからのインタラクションを受けて動作します。
 
 ```cs
 using DotFeather;
@@ -16,7 +26,6 @@ public class Example : GameBase
 
     protected override void OnLoad(object sender, EventArgs e)
     {
-        var ui = new UIForm();
 
         label = new Label();
         textBox = new TextBox();
@@ -33,11 +42,9 @@ public class Example : GameBase
             label.Text = textBox.Text;
         };
 
-        ui.Add(label);
-        ui.Add(textBox);
-        ui.Add(button);
-
-        Root.Add(ui);
+        Root.Add(label);
+        Root.Add(textBox);
+        Root.Add(button);
     }
 
     protected override void OnUpdate(object sender, DFEventArgs e)
