@@ -24,6 +24,8 @@
 ### Graphics Update
 
 - Texture2D をガベージコレクションできるように
+- Texture2D.LoadFromByteArray()
+- Texture2D.LoadFromStream()
 - Graphic.Polygon();
 - Graphic.Circle();
 - Graphic.Ellipse();
