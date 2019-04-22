@@ -12,14 +12,14 @@
 - ウディタ仕様オートタイルの追加
 
 ## 1.0.0-RC
+- Font API の追加
 - 細部のバグ修正が多分入る
 - 問題なければリリース
 
 ## 0.9.0-beta
-### Finally Update
+### Audio Update
 
 - Audio API の追加
-- Font API の追加
 
 
 ## 0.8.0-beta
